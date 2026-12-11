@@ -166,7 +166,8 @@ p <- ggplot(pie_sucursal, aes(x = "", y = ventas, fill = region)) +
   coord_polar("y", start = 0) +
   scale_fill_manual(values = COLOR_REGION, guide = "none") +
   labs(title = "Participación de cada sucursal en las ventas (USD)") +
-  theme_void()
+  theme_void() +
+  theme(plot.title = element_text(hjust = 0.5, size = 11))
 guardar(p, "pastel_volumen_sucursal", width = 5, height = 3.2)
 
 # ---------------------------------------------------------------------------
