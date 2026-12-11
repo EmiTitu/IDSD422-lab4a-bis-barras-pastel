@@ -1,8 +1,13 @@
-# Informe — Barras y pastel: reporte para gerencia (Práctica 4a-bis)
+## Práctica 4a-bis: Barras y pastel — Reporte para gerencia
 
-**Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Nombre:**Tituaña Pulupa Emily Pauleth · **Fecha:** 10/12/2026
+Asignatura IDSD422 — Estadística y Programación para Ciencia de Datos I
 
-Repositorio: https://github.com/EmiTitu/IDSD422-lab4a-bis-barras-pastel
+|                    |                                                                                                                          |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Estudiante         | Tituaña Pulupa Emily Pauleth — usuario de GitHub: EmiTitu                                                                |
+| Período académico  | 2026-B                                                                                                                   |
+| Fecha de entrega   | 10/12/2026                                                                                                               |
+| Repositorio (fork) | [https://github.com/EmiTitu/IDSD422-lab4a-bis-barras-pastel](https://github.com/EmiTitu/IDSD422-lab4a-bis-barras-pastel) |
 
 ## Resumen ejecutivo
 
@@ -85,4 +90,5 @@ Pastel por sucursal (Figura 6, base: dólares). Con cinco categorías no permite
 Por día de venta, la región que más vende es Costa: 2,212.4 USD por día frente a 1,588.0 USD de Sierra (base: dólares por día), un 39.3 % más. No coincide con la región que tiene más días (Sierra: 168 contra 112; base: días) porque Sierra tiene tres sucursales y Costa dos, y los días solo cuentan cuántos registros hay, no cuánto se vendió. Gerencia no debería leer los días como desempeño: para decidir dónde reforzar inventario o promociones debe comparar la venta media por día. Con 5 sucursales y 8 semanas, esto describe el período analizado y no proyecta.
 
 ## 7. Declaración de uso de IA:
- Usé Claude como apoyo para armar los scripts y un borrador de este informe; ejecuté el código, revisé las cifras contra mis resultados y puedo explicar cada parte.
+
+Usé Claude como apoyo para armar los scripts y un borrador de este informe; ejecuté el código, revisé las cifras contra mis resultados y puedo explicar cada parte.
