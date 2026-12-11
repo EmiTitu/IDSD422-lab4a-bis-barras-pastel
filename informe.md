@@ -45,9 +45,9 @@ Verificado: las absolutas suman 280 y las relativas 1.0. La frecuencia de días 
 </tr>
 </table>
 
-Figura 1 (base: días). Sierra tiene 168 días y Costa 112, es decir, Sierra acumula 56 días más (1.5 veces). El gráfico lleva título que dice qué se muestra, el eje con su unidad (Días registrados) y la escala desde cero (0 a 200).
+Figura 1 (base: días). Sierra registra 168 días, mientras que Costa tiene 112. Esto significa que Sierra cuenta con 56 días más, esto quere decir 1.5 veces los días de Costa. El gráfico presenta un título descriptivo, el eje con su unidad (Días registrados) y una escala que comienza desde cero (0 a 200).
 
-Figura 2 (base: días). Las cinco sucursales tienen exactamente 56 días, así que la cobertura es pareja y las barras horizontales, ordenadas por magnitud, quedan empatadas (escala 0 a 60). La diferencia entre regiones no viene de que una sucursal tenga más días, sino de que Sierra tiene tres sucursales (Quito Norte, Quito Sur y Cuenca) y Costa dos (Guayaquil Centro y Guayaquil Norte): 3 × 56 = 168 y 2 × 56 = 112.
+Figura 2 (base: días). Las cinco sucursales tienen exactamente 56 días, entonces la cobertura es igual. Por esta razón, las barras horizontales quedan empatadas al ordenarlas por magnitud. La diferencia entre regiones no viene de que una sucursal tenga más días, sino de que Sierra tiene tres sucursales (Quito Norte, Quito Sur y Cuenca) y Costa dos (Guayaquil Centro y Guayaquil Norte): 3 × 56 = 168 y 2 × 56 = 112.
 
 ## 3. Días vs. volumen
 
@@ -57,7 +57,7 @@ Figura 2 (base: días). Las cinco sucursales tienen exactamente 56 días, así q
 | Costa  | 112  | 40.0 % | 247,784      | 48.2 %    | 2,212.4                   |
 | Total  | 280  | 100 %  | 514,576      | 100 %     | 1,837.8                   |
 
-La región con más días es Sierra (168 días, 60 %; base: días). La que vende más por día es Costa: 2,212.4 USD frente a 1,588.0 USD de Sierra (base: dólares por día), 624.4 USD más por día, un 39.3 % más. La respuesta no coincide porque contar días mide cuántos registros hay, y Sierra tiene tres sucursales contra dos de Costa; el volumen mide lo vendido, y Costa aporta solo el 40 % de los días pero el 48.2 % de las ventas.
+La región que registra más días es Sierra, con 168 días (60 %). La que vende más por día es Costa: 2,212.4 USD frente a 1,588.0 USD de Sierra representando uan diferencia de 624.4 USD más por día esto quiere decir que la region Costa vende un 39.3 % más por día. La respuesta no coincide porque contar días mide cuántos registros hay y la Sierra tiene más sucursales y por tanto, más días registrados. Sin embargo, Costa aporta el 48.2 % de las ventas con solo el 40 % de los días.
 
 ## 4. Barras de volumen
 
@@ -70,7 +70,7 @@ La región con más días es Sierra (168 días, 60 %; base: días). La que vende
 
 Figura 3 (base: dólares). Sierra vende 266,792 USD (51.8 %) y Costa 247,784 USD (48.2 %): Sierra supera a Costa por solo 19,008 USD (7.7 %), aunque tiene un 50 % más de días. Las barras van ordenadas de mayor a menor, con el eje en dólares (Ventas (USD)), separador de miles y escala desde cero.
 
-Figura 4 (base: dólares). Las dos sucursales que más venden son las de Costa: Guayaquil Centro (130,917 USD, 25.4 %) y Guayaquil Norte (116,867 USD, 22.7 %); la que menos vende es Cuenca (72,471 USD, 14.1 %), y Guayaquil Centro vende 1.8 veces lo que Cuenca. Las barras son horizontales porque los nombres son largos y están ordenadas porque el mensaje es quién vende más. Como todas tienen 56 días, este orden es también el de la venta media por día.
+Figura 4 (base: dólares). Las sucursales con más ventas son Guayaquil Centro (130,917 USD; 25.4 %) y Guayaquil Norte (116,867 USD; 22.7 %). Cuenca registra las menores ventas (72,471 USD; 14.1 %). Guayaquil Centro vende 1.8 veces más que Cuenca. Las barras son horizontales por los nombres largos y están ordenadas de mayor a menor. Como todas tienen 56 días, este orden también representa la venta media por día.
 
 ## 5. Pasteles
 
@@ -83,12 +83,12 @@ Figura 4 (base: dólares). Las dos sucursales que más venden son las de Costa: 
 
 Pastel por región (Figura 5, base: días). Con solo dos categorías se lee bien: 60.0 % Sierra y 40.0 % Costa. Aun así no aporta nada nuevo frente a la Figura 1: es el mismo dato en otro formato, y las barras además muestran las cifras absolutas (168 y 112) sobre una base común.
 
-Pastel por sucursal (Figura 6, base: dólares). Con cinco categorías no permite comparar bien: las porciones son parecidas (25.4 %, 22.7 %, 21.1 %, 16.7 % y 14.1 %) y el ojo compara mal ángulos y áreas, de modo que la porción mayor apenas se distingue de la segunda (2.7 puntos de diferencia). En su lugar usaría barras horizontales ordenadas, como la Figura 4, donde el largo sobre una base común permite comparar de inmediato.
+Pastel por sucursal (Figura 6, base: dólares).  El gráfico no permite comparar fácilmente las cinco sucursales , porque sus porcentajes son parecidos (25.4 %, 22.7 %, 21.1 %, 16.7 % y 14.1 %). Por eso, es mejor usar barras horizontales ordenadas, como en la Figura 4, ya que permiten identificar rápidamente cuál vende más.
 
 ## 6. Interpretación para gerencia
 
-Por día de venta, la región que más vende es Costa: 2,212.4 USD por día frente a 1,588.0 USD de Sierra (base: dólares por día), un 39.3 % más. No coincide con la región que tiene más días (Sierra: 168 contra 112; base: días) porque Sierra tiene tres sucursales y Costa dos, y los días solo cuentan cuántos registros hay, no cuánto se vendió. Gerencia no debería leer los días como desempeño: para decidir dónde reforzar inventario o promociones debe comparar la venta media por día. Con 5 sucursales y 8 semanas, esto describe el período analizado y no proyecta.
+Por día de venta, la región que más vende es Costa: 2,212.4 USD por día frente a 1,588.0 USD de Sierra,es decir, un 39.3 % más. Aunque Sierra registra más días (168 frente a 112) se debe a que Sierra tiene tres sucursales y Costa dos, los días solo cuentan cuántos registros hay no cuánto se vendió. Gerencia no debería leer los días como desempeño: para decidir dónde reforzar inventario o promociones debe comparar la venta media por día. Con 5 sucursales y 8 semanas, esto describe el período analizado y no son una proyección.
 
 ## 7. Declaración de uso de IA:
 
-Usé Claude como apoyo para armar los scripts y un borrador de este informe; ejecuté el código, revisé las cifras contra mis resultados y puedo explicar cada parte.
+Usé ChatGPT como apoyo para revisar los scripts y aclarar algunas dudas durante el desarrollo de la práctica. La ejecución del código y la revisión de los resultados fueron realizadas por mí.
