@@ -83,3 +83,6 @@ Pastel por sucursal (Figura 6, base: dólares). Con cinco categorías no permite
 ## 6. Interpretación para gerencia
 
 Por día de venta, la región que más vende es Costa: 2,212.4 USD por día frente a 1,588.0 USD de Sierra (base: dólares por día), un 39.3 % más. No coincide con la región que tiene más días (Sierra: 168 contra 112; base: días) porque Sierra tiene tres sucursales y Costa dos, y los días solo cuentan cuántos registros hay, no cuánto se vendió. Gerencia no debería leer los días como desempeño: para decidir dónde reforzar inventario o promociones debe comparar la venta media por día. Con 5 sucursales y 8 semanas, esto describe el período analizado y no proyecta.
+
+## 7. Declaración de uso de IA:
+ Usé Claude como apoyo para armar los scripts y un borrador de este informe; ejecuté el código, revisé las cifras contra mis resultados y puedo explicar cada parte.
